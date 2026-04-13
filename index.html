@@ -1,0 +1,686 @@
+<!doctype html>
+<html lang="es-ar">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>
+      RSG Contabilidad · Rita Soledad Gauna · Contadora Pública · Buenos Aires
+    </title>
+    <meta
+      name="description"
+      content="RSG Contabilidad. Contadora pública en Buenos Aires especializada en monotributo, PyMEs, emprendedores y profesionales independientes. Atención personalizada con Rita Soledad Gauna."
+    />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,300;0,9..144,400;0,9..144,500;0,9..144,600;1,9..144,300;1,9..144,400;1,9..144,500&family=DM+Sans:wght@300;400;500;600&family=JetBrains+Mono:wght@400;500&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <!-- Header -->
+    <header class="header" id="header">
+      <div class="header-inner">
+        <a href="index.html" class="logo-link">
+          <img src="img/logo.svg" alt="RSG Contabilidad" class="logo" />
+        </a>
+
+        <button class="hamburger" id="hamburger" aria-label="Abrir menu">
+          <span></span>
+          <span></span>
+          <span></span>
+        </button>
+
+        <nav class="nav" id="nav">
+          <ul class="nav-list">
+            <li class="nav-item"><a href="index.html">Inicio</a></li>
+            <li class="nav-item has-submenu">
+              <a href="servicios.html"
+                >Servicios
+                <svg class="chevron" width="10" height="6" viewBox="0 0 10 6">
+                  <path
+                    d="M1 1l4 4 4-4"
+                    stroke="currentColor"
+                    stroke-width="1.5"
+                    fill="none"
+                  /></svg
+              ></a>
+              <ul class="submenu">
+                <li>
+                  <a href="servicios.html#monotributo"
+                    >Monotributo y Autónomos</a
+                  >
+                </li>
+                <li>
+                  <a href="servicios.html#certificaciones"
+                    >Certificaciones Contables</a
+                  >
+                </li>
+                <li>
+                  <a href="servicios.html#sueldos">Liquidación de Sueldos</a>
+                </li>
+                <li>
+                  <a href="servicios.html#sociedades"
+                    >Constitución de Sociedades</a
+                  >
+                </li>
+                <li>
+                  <a href="servicios.html#impuestos">Declaraciones AFIP</a>
+                </li>
+                <li><a href="servicios.html#planes">Planes de Pago</a></li>
+              </ul>
+            </li>
+            <li class="nav-item"><a href="contacto.html">Contacto</a></li>
+          </ul>
+          <a href="https://wa.me/5491164729412" class="nav-cta">WhatsApp</a>
+        </nav>
+      </div>
+    </header>
+
+    <!-- Hero with Parallax -->
+    <section class="hero" id="hero">
+      <div class="parallax-bg" data-parallax="0.4">
+        <img src="img/hero-bg.jpg" alt="" class="parallax-img" />
+      </div>
+      <div class="hero-overlay"></div>
+      <div class="hero-monogram" aria-hidden="true">rsg</div>
+      <div class="container hero-container">
+        <div class="hero-content">
+          <div class="hero-eyebrow">Contadora Pública</div>
+          <h1 class="hero-title">
+            Tu contabilidad <em>al día</em>, sin dolores de cabeza.
+          </h1>
+          <p class="hero-sub">
+            Asesoramiento cercano y confiable para monotributistas, PyMEs,
+            emprendedores y profesionales independientes. Cumplimiento fiscal
+            garantizado y atención personalizada.
+          </p>
+          <div class="hero-actions">
+            <a href="contacto.html" class="btn btn-primary"
+              >Agendar una consulta
+              <svg width="16" height="16" viewBox="0 0 16 16" fill="none">
+                <path
+                  d="M3 8h10M9 4l4 4-4 4"
+                  stroke="currentColor"
+                  stroke-width="1.5"
+                /></svg
+            ></a>
+            <a href="servicios.html" class="btn btn-outline"
+              >Nuestros servicios</a
+            >
+          </div>
+          <div class="hero-meta">
+            <div class="hero-meta-item">
+              <strong>+5</strong>Años de experiencia
+            </div>
+            <div class="hero-meta-item">
+              <strong>+100</strong>Clientes activos
+            </div>
+            <div class="hero-meta-item">
+              <strong>100%</strong>Cumplimiento fiscal
+            </div>
+          </div>
+        </div>
+      </div>
+      <div class="hero-scroll-hint">
+        <span>Scroll</span>
+        <div class="scroll-line"></div>
+      </div>
+    </section>
+
+    <!-- Ticker -->
+    <div class="ticker" aria-hidden="true">
+      <div class="ticker-track">
+        <span class="ticker-item">Monotributo</span>
+        <span class="ticker-item">Autónomos</span>
+        <span class="ticker-item">Facturación Electrónica</span>
+        <span class="ticker-item">SIRADIG</span>
+        <span class="ticker-item">Casas Particulares</span>
+        <span class="ticker-item">Sueldos &amp; Cargas</span>
+        <span class="ticker-item">Certificaciones</span>
+        <span class="ticker-item">Declaraciones AFIP</span>
+        <span class="ticker-item">Monotributo</span>
+        <span class="ticker-item">Autónomos</span>
+        <span class="ticker-item">Facturación Electrónica</span>
+        <span class="ticker-item">SIRADIG</span>
+        <span class="ticker-item">Casas Particulares</span>
+        <span class="ticker-item">Sueldos &amp; Cargas</span>
+        <span class="ticker-item">Certificaciones</span>
+        <span class="ticker-item">Declaraciones AFIP</span>
+      </div>
+    </div>
+
+    <!-- About -->
+    <section class="section-about">
+      <div class="container">
+        <div class="about-grid">
+          <div class="about-text-col" data-reveal>
+            <span class="section-label">Quien soy</span>
+            <h2 class="about-heading">
+              Una contadora <em>cercana</em>, con mirada de socia estratégica
+              para tu proyecto.
+            </h2>
+            <p class="about-text">
+              Soy Rita Soledad Gauna, contadora pública (UNTREF) y licenciada en
+              Relaciones del Trabajo (UBA). Desde hace más de cinco años
+              acompaño a emprendedores, PyMEs y profesionales independientes en
+              todas las etapas de su vida fiscal.
+            </p>
+            <p class="about-text">
+              Creo en un trato humano y directo: explico cada número con
+              palabras claras, respondo en tiempo y forma y me ocupo de que
+              nunca te sorprenda un vencimiento. Mi objetivo es que puedas
+              dedicarte a lo que sabés hacer, tranquilo de que lo contable está
+              en orden.
+            </p>
+            <div class="about-sign">
+              <div>
+                <div class="about-sign-name">Rita S. Gauna</div>
+                <div class="about-sign-role">
+                  Contadora Pública &middot; Mat. T.435 / F.244
+                </div>
+              </div>
+            </div>
+          </div>
+          <div class="about-img-col" data-reveal="right">
+            <div class="about-img-wrapper">
+              <img
+                src="img/rita.png"
+                alt="Rita Soledad Gauna"
+                class="about-img"
+              />
+              <div class="about-img-accent"></div>
+              <div class="about-img-tag">
+                <div class="about-img-tag-num">2019</div>
+                <div class="about-img-tag-lbl">Ejerciendo desde</div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Stats -->
+    <section class="section-stats">
+      <div class="container">
+        <div class="stats-grid" data-stagger>
+          <div class="stat-item">
+            <div class="stat-number">+100</div>
+            <div class="stat-label">Clientes activos</div>
+          </div>
+          <div class="stat-item">
+            <div class="stat-number">+5</div>
+            <div class="stat-label">Años de experiencia</div>
+          </div>
+          <div class="stat-item">
+            <div class="stat-number">11</div>
+            <div class="stat-label">Servicios integrales</div>
+          </div>
+          <div class="stat-item">
+            <div class="stat-number">100%</div>
+            <div class="stat-label">Cumplimiento fiscal</div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Parallax Break -->
+    <section class="parallax-break">
+      <div class="parallax-bg" data-parallax="0.3">
+        <img src="img/parallax-mid.jpg" alt="" class="parallax-img" />
+      </div>
+      <div class="parallax-break-overlay"></div>
+      <div class="parallax-break-content" data-reveal>
+        <span class="parallax-quote-mark">&ldquo;</span>
+        <blockquote class="parallax-quote">
+          Mi compromiso es simple: que tu contabilidad deje de ser un problema y
+          se vuelva una herramienta para crecer.
+        </blockquote>
+        <div class="parallax-quote-attr">Rita S. Gauna · Contadora Pública</div>
+      </div>
+    </section>
+
+    <!-- Services -->
+    <section class="section-services">
+      <div class="container">
+        <div class="services-header" data-reveal>
+          <span class="section-label">Servicios</span>
+          <h2 class="services-heading">
+            Todo lo que tu proyecto <em>necesita</em> para estar en regla.
+          </h2>
+          <p class="services-intro">
+            Desde tu alta en monotributo hasta la liquidación completa de
+            sueldos y auditorías: un único punto de contacto para lo contable,
+            impositivo y laboral.
+          </p>
+        </div>
+
+        <div class="services-grid" data-stagger>
+          <a href="servicios.html#monotributo" class="service-card">
+            <div class="service-card-number">N°01 / Fiscal</div>
+            <div class="service-card-icon">
+              <svg
+                viewBox="0 0 24 24"
+                width="22"
+                height="22"
+                fill="none"
+                stroke="currentColor"
+                stroke-width="1.5"
+              >
+                <rect x="4" y="3" width="16" height="18" rx="1" />
+                <path d="M9 8h6M9 12h6M9 16h4" />
+              </svg>
+            </div>
+            <h3 class="service-card-title">Monotributo &amp; Autónomos</h3>
+            <p class="service-card-desc">
+              Altas, bajas, recategorizaciones y presentaciones mensuales. Nunca
+              más te sorprende un vencimiento.
+            </p>
+            <span class="service-card-link">Conocer más &rarr;</span>
+          </a>
+
+          <a href="servicios.html#certificaciones" class="service-card">
+            <div class="service-card-number">N°02 / Contable</div>
+            <div class="service-card-icon">
+              <svg
+                viewBox="0 0 24 24"
+                width="22"
+                height="22"
+                fill="none"
+                stroke="currentColor"
+                stroke-width="1.5"
+              >
+                <path d="M14 3v5h5" />
+                <path
+                  d="M17 21H7a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h7l5 5v11a2 2 0 0 1-2 2z"
+                />
+                <path d="M9 13l2 2 4-4" />
+              </svg>
+            </div>
+            <h3 class="service-card-title">Certificaciones Contables</h3>
+            <p class="service-card-desc">
+              Certificaciones de ingresos, origen de fondos y estados
+              patrimoniales para bancos, consulados y organismos.
+            </p>
+            <span class="service-card-link">Conocer más &rarr;</span>
+          </a>
+
+          <a href="servicios.html#sueldos" class="service-card">
+            <div class="service-card-number">N°03 / Laboral</div>
+            <div class="service-card-icon">
+              <svg
+                viewBox="0 0 24 24"
+                width="22"
+                height="22"
+                fill="none"
+                stroke="currentColor"
+                stroke-width="1.5"
+              >
+                <path d="M17 21v-2a4 4 0 0 0-4-4H7a4 4 0 0 0-4 4v2" />
+                <circle cx="10" cy="7" r="4" />
+                <path d="M23 21v-2a4 4 0 0 0-3-3.87M16 3.13a4 4 0 0 1 0 7.75" />
+              </svg>
+            </div>
+            <h3 class="service-card-title">Liquidación de Sueldos</h3>
+            <p class="service-card-desc">
+              Recibos, cargas sociales, F.931, SIRADIG y todos los trámites
+              laborales, incluyendo casas particulares.
+            </p>
+            <span class="service-card-link">Conocer más &rarr;</span>
+          </a>
+
+          <a href="servicios.html#sociedades" class="service-card">
+            <div class="service-card-number">N°04 / Societario</div>
+            <div class="service-card-icon">
+              <svg
+                viewBox="0 0 24 24"
+                width="22"
+                height="22"
+                fill="none"
+                stroke="currentColor"
+                stroke-width="1.5"
+              >
+                <path d="M3 21h18" />
+                <path d="M5 21V9l7-5 7 5v12" />
+                <path d="M10 21V13h4v8" />
+              </svg>
+            </div>
+            <h3 class="service-card-title">Constitución de Sociedades</h3>
+            <p class="service-card-desc">
+              Armado de SAS, SRL y SA, inscripciones en IGJ/AFIP/AGIP y todo el
+              andamiaje para arrancar tu empresa.
+            </p>
+            <span class="service-card-link">Conocer más &rarr;</span>
+          </a>
+
+          <a href="servicios.html#impuestos" class="service-card">
+            <div class="service-card-number">N°05 / Impositivo</div>
+            <div class="service-card-icon">
+              <svg
+                viewBox="0 0 24 24"
+                width="22"
+                height="22"
+                fill="none"
+                stroke="currentColor"
+                stroke-width="1.5"
+              >
+                <circle cx="12" cy="12" r="10" />
+                <path
+                  d="M12 6v12M16 9H9.5a2.5 2.5 0 0 0 0 5H14.5a2.5 2.5 0 0 1 0 5H8"
+                />
+              </svg>
+            </div>
+            <h3 class="service-card-title">Declaraciones AFIP</h3>
+            <p class="service-card-desc">
+              IVA, Ganancias, Bienes Personales, Ingresos Brutos. Liquidaciones,
+              planeamiento y representación fiscal.
+            </p>
+            <span class="service-card-link">Conocer más &rarr;</span>
+          </a>
+
+          <a href="servicios.html#planes" class="service-card">
+            <div class="service-card-number">N°06 / Regularización</div>
+            <div class="service-card-icon">
+              <svg
+                viewBox="0 0 24 24"
+                width="22"
+                height="22"
+                fill="none"
+                stroke="currentColor"
+                stroke-width="1.5"
+              >
+                <path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z" />
+                <path d="M9 12l2 2 4-4" />
+              </svg>
+            </div>
+            <h3 class="service-card-title">Planes de Pago</h3>
+            <p class="service-card-desc">
+              Negociación y armado de planes ante ARCA, ARBA y AGIP. Regularizá
+              deudas sin estrés y sin multas.
+            </p>
+            <span class="service-card-link">Conocer más &rarr;</span>
+          </a>
+        </div>
+      </div>
+    </section>
+
+    <!-- Process -->
+    <section class="section-process">
+      <div class="container">
+        <div class="process-head" data-reveal>
+          <span class="section-label">Cómo trabajamos</span>
+          <h2 class="process-heading">
+            Un proceso <em>simple</em>, transparente y 100% digital.
+          </h2>
+        </div>
+        <div class="process-steps" data-stagger>
+          <div class="process-step">
+            <span class="process-num">Paso 01</span>
+            <h3>Primera consulta</h3>
+            <p>
+              Agenda una llamada sin compromiso para entender tu situación y
+              definir qué necesitás.
+            </p>
+          </div>
+          <div class="process-step">
+            <span class="process-num">Paso 02</span>
+            <h3>Diagnóstico</h3>
+            <p>
+              Revisamos tu historial fiscal, identificamos riesgos y proponemos
+              un plan de trabajo claro.
+            </p>
+          </div>
+          <div class="process-step">
+            <span class="process-num">Paso 03</span>
+            <h3>Puesta en regla</h3>
+            <p>
+              Regularizamos inscripciones, deudas y pendientes. Tenés todo
+              documentado paso a paso.
+            </p>
+          </div>
+          <div class="process-step">
+            <span class="process-num">Paso 04</span>
+            <h3>Acompañamiento</h3>
+            <p>
+              Control mensual, recordatorios de vencimientos y respuestas
+              rápidas por WhatsApp o email.
+            </p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Sectors Parallax -->
+    <section class="parallax-sectors">
+      <div class="parallax-bg" data-parallax="0.25">
+        <img src="img/services-bg.jpg" alt="" class="parallax-img" />
+      </div>
+      <div class="parallax-break-overlay"></div>
+      <div class="container">
+        <div class="sectors-content" data-reveal>
+          <span class="section-label section-label--light">Para quién</span>
+          <h2 class="sectors-heading">
+            Acompañamos todo tipo de <em>emprendimientos</em> y profesiones.
+          </h2>
+          <p class="sectors-intro">
+            Trabajo con clientes de rubros diversos, en toda Argentina. Algunas
+            de las actividades que asesoro en el día a día:
+          </p>
+          <div class="sectors-tags" data-stagger>
+            <span class="sector-tag">Diseño &amp; Creativos</span>
+            <span class="sector-tag">Desarrollo / IT</span>
+            <span class="sector-tag">Consultoría</span>
+            <span class="sector-tag">Salud</span>
+            <span class="sector-tag">Gastronomía</span>
+            <span class="sector-tag">E-commerce</span>
+            <span class="sector-tag">Inmobiliarias</span>
+            <span class="sector-tag">Estudios Jurídicos</span>
+            <span class="sector-tag">Construcción</span>
+            <span class="sector-tag">Marketing</span>
+            <span class="sector-tag">Educación</span>
+            <span class="sector-tag">Freelancers</span>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Team Section -->
+    <section class="section-team">
+      <div class="container">
+        <div class="team-grid">
+          <div class="team-img-col" data-reveal="left">
+            <div class="team-img-wrapper">
+              <img
+                src="img/rita.png"
+                alt="Rita Soledad Gauna"
+                class="team-img"
+              />
+            </div>
+          </div>
+          <div class="team-text-col" data-reveal>
+            <span class="section-label">Perfil profesional</span>
+            <h2 class="team-heading">
+              Formación, <em>experiencia</em> y vocación por el detalle.
+            </h2>
+            <p class="team-text">
+              Me formé en dos universidades públicas (UNTREF y UBA) y sigo
+              capacitándome permanentemente en temas tributarios y laborales.
+              Esa doble mirada (contable y de RRHH) me permite acompañar
+              proyectos en todas sus dimensiones.
+            </p>
+            <div class="team-creds">
+              <div class="team-cred">
+                <svg
+                  class="team-cred-icon"
+                  viewBox="0 0 24 24"
+                  fill="none"
+                  stroke="currentColor"
+                  stroke-width="1.5"
+                >
+                  <path d="M22 10v6M2 10l10-5 10 5-10 5z" />
+                  <path d="M6 12v5c3 3 9 3 12 0v-5" />
+                </svg>
+                <div>
+                  <div class="team-cred-label">Contadora Pública</div>
+                  <div class="team-cred-val">UNTREF</div>
+                </div>
+              </div>
+              <div class="team-cred">
+                <svg
+                  class="team-cred-icon"
+                  viewBox="0 0 24 24"
+                  fill="none"
+                  stroke="currentColor"
+                  stroke-width="1.5"
+                >
+                  <path d="M22 10v6M2 10l10-5 10 5-10 5z" />
+                  <path d="M6 12v5c3 3 9 3 12 0v-5" />
+                </svg>
+                <div>
+                  <div class="team-cred-label">Lic. Rel. del Trabajo</div>
+                  <div class="team-cred-val">UBA</div>
+                </div>
+              </div>
+              <div class="team-cred">
+                <svg
+                  class="team-cred-icon"
+                  viewBox="0 0 24 24"
+                  fill="none"
+                  stroke="currentColor"
+                  stroke-width="1.5"
+                >
+                  <path
+                    d="M12 2v4M12 18v4M4.93 4.93l2.83 2.83M16.24 16.24l2.83 2.83M2 12h4M18 12h4M4.93 19.07l2.83-2.83M16.24 7.76l2.83-2.83"
+                  />
+                </svg>
+                <div>
+                  <div class="team-cred-label">Matrícula</div>
+                  <div class="team-cred-val">T.435 / F.244</div>
+                </div>
+              </div>
+              <div class="team-cred">
+                <svg
+                  class="team-cred-icon"
+                  viewBox="0 0 24 24"
+                  fill="none"
+                  stroke="currentColor"
+                  stroke-width="1.5"
+                >
+                  <path d="M20 6L9 17l-5-5" />
+                </svg>
+                <div>
+                  <div class="team-cred-label">Especialidad</div>
+                  <div class="team-cred-val">PyMEs &amp; Monotributo</div>
+                </div>
+              </div>
+            </div>
+            <a href="contacto.html" class="btn btn-dark"
+              >Agendar una consulta
+              <svg width="16" height="16" viewBox="0 0 16 16" fill="none">
+                <path
+                  d="M3 8h10M9 4l4 4-4 4"
+                  stroke="currentColor"
+                  stroke-width="1.5"
+                /></svg
+            ></a>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Endorsements -->
+    <section class="section-endorsements">
+      <div class="container">
+        <p class="endorsement-label">Matriculada &amp; adherente a</p>
+        <div class="endorsement-row">
+          <span class="endorsement">CPCECABA</span>
+          <span class="endorsement">FACPCE</span>
+          <span class="endorsement">ARCA</span>
+          <span class="endorsement">ERREPAR</span>
+        </div>
+      </div>
+    </section>
+
+    <!-- CTA Parallax -->
+    <section class="parallax-cta">
+      <div class="parallax-bg" data-parallax="0.35">
+        <img src="img/parallax-cta.jpg" alt="" class="parallax-img" />
+      </div>
+      <div class="parallax-cta-overlay"></div>
+      <div class="parallax-cta-content" data-reveal>
+        <h2 class="cta-heading">Hablemos <em>sin compromiso</em>.</h2>
+        <p class="cta-sub">
+          Contame qué necesitás y en menos de 24hs recibís una propuesta clara,
+          sin letra chica ni sorpresas.
+        </p>
+        <div class="cta-actions">
+          <a href="https://wa.me/5491164729412" class="btn btn-primary btn-lg"
+            >WhatsApp directo
+            <svg width="16" height="16" viewBox="0 0 16 16" fill="none">
+              <path
+                d="M3 8h10M9 4l4 4-4 4"
+                stroke="currentColor"
+                stroke-width="1.5"
+              /></svg
+          ></a>
+          <a href="contacto.html" class="btn btn-outline btn-lg"
+            >Enviar consulta</a
+          >
+        </div>
+      </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section class="section-contact">
+      <div class="container">
+        <div class="contact-grid" data-reveal>
+          <div class="contact-col">
+            <div class="contact-logo-wrap">
+              <img
+                src="img/logo.svg"
+                alt="RSG Contabilidad"
+                class="contact-logo"
+              />
+            </div>
+            <p class="contact-tagline">
+              Contadora pública desde 2019. Atención personalizada, sin
+              intermediarios.
+            </p>
+          </div>
+          <div class="contact-col">
+            <h3 class="contact-title">Estudio</h3>
+            <p>Buenos Aires, Argentina</p>
+            <p>Atención 100% remota</p>
+            <p>y presencial con cita</p>
+          </div>
+          <div class="contact-col">
+            <h3 class="contact-title">Contacto</h3>
+            <p><a href="tel:+5491164729412">+54 9 11 6472-9412</a></p>
+            <p><a href="https://wa.me/5491164729412">WhatsApp directo</a></p>
+            <p>
+              <a href="mailto:ritasgauna@gmail.com">ritasgauna@gmail.com</a>
+            </p>
+          </div>
+          <div class="contact-col">
+            <h3 class="contact-title">Horario</h3>
+            <p>Lunes a Viernes</p>
+            <p>9:00 a 18:00 hs</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+      <div class="footer-inner">
+        <p>
+          Copyright &copy; 2026 RSG Contabilidad &middot; Rita Soledad Gauna
+        </p>
+        <p class="footer-meta">Mat. T.435 / F.244 &middot; CPCECABA</p>
+      </div>
+    </footer>
+
+    <script src="script.js"></script>
+  </body>
+</html>
